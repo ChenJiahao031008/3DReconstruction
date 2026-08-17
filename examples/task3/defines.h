@@ -6,7 +6,7 @@
 #define IMAGEBASEDMODELLINGEDU_DEFINES_H
 
 #include <string>
-#define  MAX_PIXELS 6000000
+#define  MAX_PIXELS 20000000
 
 // 重建一个三维点需要的最少的视角个数
 #define MIN_VIEWS_PER_TRACK  2
